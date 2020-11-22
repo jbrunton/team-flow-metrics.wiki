@@ -1,4 +1,4 @@
-When getting started with flow metrics, it's quite common for a team to use epics merely as containers for stories, and not to move epics through a workflow at all – i.e. historical epics have never been moved into In Progress or Done status categories.
+When getting started with flow metrics, it's quite common for a team to use epics merely as containers for stories, and not to move epics through a workflow at all – i.e. completed epics have never been moved into In Progress or Done status categories.
 
 To help estimate the cycle times for such epics, there are some environment variables which can be set to estimate epic cycle times based on the transitions of the stories they contain. These variables are:
 
