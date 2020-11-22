@@ -1,6 +1,6 @@
 When getting started with flow metrics, it's quite common for a team to use epics merely as containers for stories, and not to move epics through a workflow at all – i.e. completed epics have never been moved into In Progress or Done status categories.
 
-To help estimate the cycle times for such epics, there are some environment variables which can be set to infer epic cycle times based on the transitions of the stories they contain. These variables are:
+To help estimate the cycle times for such epics, there are some environment variables which can be set to infer epic cycle times based on the transitions of the stories they contain (from the start time of the first started story to the completion date of the last completed story). These variables are:
 
 * `EPIC_CYCLE_TIME_STRATEGY` – if set to `STORIES`, will estimate epic cycle times based on the transitions of stories in the epic.
 * `EPIC_CYCLE_TIME_DONE_TIMEOUT` – if set, will assume any epics in which no stories have been transitioned within
